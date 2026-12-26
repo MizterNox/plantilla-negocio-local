@@ -1,0 +1,203 @@
+{
+  "name": "Brava Café & Bistro",
+  "shortName": "BRAVA",
+  "brandIcon": "coffee",
+  "whatsappNumber": "51999888777",
+  "defaultMessage": "Hola Brava Café & Bistro, me gustaría hacer un pedido.",
+  "phoneDisplay": "+51 999 888 777",
+  "address": "Av. Principal 450, Miraflores — Lima",
+  "hours": [
+    "Lun – Sáb: 7:30 am – 9:00 pm",
+    "Dom: 8:30 am – 6:00 pm"
+  ],
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Av.+Principal+450,+Miraflores,+Lima,+Peru",
+  "mapsEmbedUrl": "https://www.google.com/maps?q=Miraflores,+Lima,+Peru&output=embed",
+  "navbar": {
+    "links": [
+      { "href": "#menu", "label": "Menú" },
+      { "href": "#nosotros", "label": "Nosotros" },
+      { "href": "#ubicacion", "label": "Ubicación" }
+    ],
+    "ctaLabel": "Pedir ahora",
+    "openMenuLabel": "Abrir menú",
+    "closeMenuLabel": "Cerrar menú"
+  },
+  "hero": {
+    "sectionId": "inicio",
+    "badge": "Café de especialidad • Delivery y recojo en tienda",
+    "title": "El café que despierta tu mañana, recién pasado en minutos.",
+    "subtitle": "Granos peruanos seleccionados, pastelería artesanal horneada cada día y atención rápida directo a tu puerta.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=85&fm=webp",
+    "imageAlt": "Tazas de café de especialidad recién preparado en barra artesanal",
+    "primaryCtaLabel": "Hacer pedido por WhatsApp",
+    "secondaryCtaLabel": "Ver carta completa",
+    "secondaryCtaHref": "#menu",
+    "metrics": [
+      { "value": "100%", "label": "Grano peruano de altura" },
+      { "value": "30 min", "label": "Tiempo promedio de envío" },
+      { "value": "7:30 am", "label": "Horneado fresco diario" }
+    ]
+  },
+  "trustSectionId": "nosotros",
+  "trustBar": [
+    {
+      "id": "delivery",
+      "title": "Entrega en 30 min",
+      "description": "Envíos rápidos en toda la zona céntrica, directo de nuestra barra a tu mesa.",
+      "icon": "clock"
+    },
+    {
+      "id": "artisan",
+      "title": "100% Artesanal",
+      "description": "Horneado fresco cada mañana con fermentación lenta y sin conservantes.",
+      "icon": "wheat"
+    },
+    {
+      "id": "payments",
+      "title": "Pagos fáciles",
+      "description": "Aceptamos Yape, Plin, tarjetas de crédito/débito y efectivo contra entrega.",
+      "icon": "wallet"
+    }
+  ],
+  "story": {
+    "eyebrow": "Nuestra barra & obrador",
+    "title": "Tostado en pequeños lotes, horneado antes del amanecer.",
+    "paragraphs": [
+      "Trabajamos directamente con caficultores de Cajamarca y Villa Rica para extraer tazas limpias, dulces y balanceadas. Mientras el molino se calibra a primera hora, nuestros croissants y panes de masa madre salen tibios del horno.",
+      "Ya sea que nos visites en nuestra barra o pidas directo por WhatsApp, cuidamos la temperatura, el empaque y el tiempo para que llegue exactamente como recién servido."
+    ],
+    "tags": ["Origen Cajamarca", "Masa madre 24h", "Yape & Plin"],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=85&fm=webp",
+    "imageAlt": "Barista preparando café de especialidad con método artesanal"
+  },
+  "catalogSectionId": "menu",
+  "catalogEyebrow": "Carta de temporada",
+  "catalogTitle": "Los favoritos de la casa",
+  "catalogSubtitle": "Elige tu antojo y envíanos tu pedido en un clic. Lo preparamos al momento.",
+  "catalogOrderLabel": "Pedir por WhatsApp",
+  "catalogMessagePrefix": "Hola Brava Café & Bistro, quiero pedir:",
+  "catalogCategories": [
+    { "id": "all", "label": "Toda la carta" },
+    { "id": "cafe", "label": "Café de especialidad" },
+    { "id": "bistro", "label": "Pastelería & Bistro" }
+  ],
+  "items": [
+    {
+      "id": "box-desayuno-brava",
+      "name": "Box Desayuno Brava",
+      "category": "bistro",
+      "badge": "Más pedido",
+      "price": "S/ 38.00",
+      "description": "Dos cafés de especialidad a elección, croissant de mantequilla recién horneado, tostada de palta y jugo natural.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80&fm=webp",
+      "alt": "Box Desayuno Brava con pastelería artesanal y acompañamientos frescos"
+    },
+    {
+      "id": "latte-vainilla-frio",
+      "name": "Latte Vainilla Frío",
+      "category": "cafe",
+      "badge": "Café frío",
+      "price": "S/ 14.00",
+      "description": "Doble espresso de origen Cajamarca sobre hielo cristalino, leche cremosa y sirope artesanal de vainilla en vaina.",
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=80&fm=webp",
+      "alt": "Latte Vainilla Frío servido en vaso de vidrio con hielo"
+    },
+    {
+      "id": "croissant-mantequilla",
+      "name": "Croissant de Mantequilla",
+      "category": "bistro",
+      "badge": "Horneado hoy",
+      "price": "S/ 12.00",
+      "description": "Hojaldre dorado de 27 capas laminado con mantequilla europea, corteza crujiente y miga aireada.",
+      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80&fm=webp",
+      "alt": "Croissant artesanal de mantequilla recién horneado"
+    },
+    {
+      "id": "flat-white-origen",
+      "name": "Flat White de Origen",
+      "category": "cafe",
+      "badge": "Cajamarca",
+      "price": "S/ 13.50",
+      "description": "Extracción precisa con notas a cacao tostado y panela, texturizado con microespuma sedosa.",
+      "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=80&fm=webp",
+      "alt": "Flat White con arte latte en taza cerámica artesanal"
+    },
+    {
+      "id": "tostada-palta-masa-madre",
+      "name": "Tostada de Palta & Masa Madre",
+      "category": "bistro",
+      "badge": "Bistro",
+      "price": "S/ 24.00",
+      "description": "Pan campesino de fermentación natural, palta hass machacada con limón sutil, aceite de oliva y semillas tostadas.",
+      "image": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=80&fm=webp",
+      "alt": "Tostada de masa madre con palta fresca y semillas"
+    },
+    {
+      "id": "pain-au-chocolat",
+      "name": "Pain au Chocolat Artesanal",
+      "category": "bistro",
+      "badge": "Cacao 70%",
+      "price": "S/ 14.50",
+      "description": "Masa hojaldrada tibia rellena con doble barra de chocolate peruano al 70% de origen Amazonas.",
+      "image": "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=80&fm=webp",
+      "alt": "Pain au Chocolat artesanal con relleno de chocolate peruano"
+    }
+  ],
+  "reviewsEyebrow": "Comunidad Brava",
+  "reviewsTitle": "Lo que dicen nuestros clientes",
+  "reviewsSubtitle": "Reseñas reales de quienes empiezan su mañana con nuestra barra y obrador.",
+  "reviews": [
+    {
+      "id": "valeria",
+      "quote": "El Box Desayuno llegó todavía tibio en menos de 25 minutos. El croissant tiene ese hojaldre crujiente que rara vez se encuentra en delivery.",
+      "author": "Valeria Mendoza",
+      "role": "Cliente frecuente • Miraflores",
+      "rating": 5
+    },
+    {
+      "id": "diego",
+      "quote": "Pedí el Flat White de Cajamarca y un Pain au Chocolat antes de una reunión. Se nota el tueste fresco y la atención por WhatsApp fue inmediata.",
+      "author": "Diego Salgado",
+      "role": "Arquitecto • San Isidro",
+      "rating": 5
+    },
+    {
+      "id": "camila",
+      "quote": "Mi parada fija de los sábados. El Latte Vainilla Frío no empalaga nada y pagar con Yape al pedir hace todo rapidísimo.",
+      "author": "Camila Paredes",
+      "role": "Diseñadora • Barranco",
+      "rating": 5
+    }
+  ],
+  "location": {
+    "sectionId": "ubicacion",
+    "eyebrow": "Visítanos en barra",
+    "title": "Ubicación y horarios",
+    "subtitle": "Pasa por tu café recién molido o recoge tu pedido listo sin hacer fila.",
+    "addressLabel": "Dirección",
+    "hoursLabel": "Horarios de atención",
+    "phoneLabel": "Teléfono & WhatsApp",
+    "mapsCtaLabel": "Cómo llegar en Google Maps"
+  },
+  "footer": {
+    "description": "Café de especialidad peruano y pastelería artesanal horneada cada mañana.",
+    "links": [
+      { "href": "#menu", "label": "Menú" },
+      { "href": "#nosotros", "label": "Nosotros" },
+      { "href": "#ubicacion", "label": "Ubicación" }
+    ],
+    "socials": [
+      { "platform": "instagram", "url": "https://instagram.com", "label": "Instagram" },
+      { "platform": "facebook", "url": "https://facebook.com", "label": "Facebook" },
+      { "platform": "whatsapp", "url": "", "label": "WhatsApp" }
+    ],
+    "rightsText": "Todos los derechos reservados.",
+    "creditPrefix": "Diseñado por",
+    "creditName": "[Tu Marca]",
+    "creditUrl": ""
+  },
+  "whatsappFloat": {
+    "tooltip": "Pide por WhatsApp",
+    "ariaLabel": "Pide por WhatsApp"
+  }
+}

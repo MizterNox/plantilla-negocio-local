@@ -1,0 +1,26 @@
+/*
+ * ============================================================================
+ * TEMA DEL NEGOCIO (Variables Semánticas conectadas a Tailwind CSS v4)
+ * ============================================================================
+ * Para adaptar esta plantilla a un nuevo cliente, modifica únicamente los
+ * valores de color y tipografía en este bloque @theme (y carga las fuentes
+ * correspondientes en index.html).
+ *
+ * Tema actual: Editorial Espresso & Terracota (Brava Café & Bistro)
+ */
+
+@theme {
+  /* Colores semánticos */
+  --color-bg: #FAF7F2;
+  --color-surface: #F2ECE1;
+  --color-border: #E5DDD0;
+  --color-dark: #1C1613;
+  --color-muted: #6B5E54;
+  --color-accent: #C85A32;
+  --color-accent-hover: #A84623;
+  --color-badge: #4A5D4E;
+
+  /* Tipografías semánticas */
+  --font-display: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
