@@ -74,7 +74,7 @@ export default function Navbar({ site }) {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-accent hover:bg-accent-hover text-bg px-4 sm:px-6 py-2.5 sm:py-3 text-sm font-medium transition-colors"
+            className="inline-flex items-center gap-2 rounded-full bg-accent hover:bg-accent-hover text-bg px-3.5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors"
           >
             <WhatsAppIcon className="w-4 h-4 shrink-0" />
             <span>{site.navbar?.ctaLabel || 'Pedir ahora'}</span>
