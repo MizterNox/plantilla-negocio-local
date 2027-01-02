@@ -1,11 +1,17 @@
 import { useState } from 'react'
 import { getWhatsAppLink } from '../utils/whatsapp'
-import { ArrowRightIcon, WhatsAppIcon } from './Icons'
+import {
+  ArrowRightIcon,
+  PlusIcon,
+  ShoppingBagIcon,
+  WhatsAppIcon,
+} from './Icons'
 import Reveal from './Reveal'
 
-export default function Catalog({ site }) {
+export default function Catalog({ site, onSelectItem }) {
   const categories = site.catalogCategories || []
   const items = site.items || []
+  const cartEnabled = Boolean(site.cart?.enabled && onSelectItem)
   const [activeCategory, setActiveCategory] = useState(
     categories[0]?.id || 'all'
   )
@@ -75,6 +81,7 @@ export default function Catalog({ site }) {
           {filteredItems.map((item, index) => {
             const orderMessage = `${messagePrefix} ${item.name} (${item.price}).`
             const orderUrl = getWhatsAppLink(site.whatsappNumber, orderMessage)
+            const hasOptions = Array.isArray(item.optionGroups) && item.optionGroups.length > 0
 
             return (
               <Reveal key={item.id || item.name} delay={(index % 3) * 70}>
@@ -109,17 +116,48 @@ export default function Catalog({ site }) {
                       {item.description}
                     </p>
 
-                    <div className="mt-6 pt-4 border-t border-border/80">
-                      <a
-                        href={orderUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-accent hover:bg-accent-hover text-bg px-6 py-3 text-sm font-medium transition-colors"
-                      >
-                        <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                        <span>{site.catalogOrderLabel || 'Pedir por WhatsApp'}</span>
-                        <ArrowRightIcon className="w-4 h-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
-                      </a>
+                    <div className="mt-6 pt-4 border-t border-border/80 flex items-center gap-2">
+                      {cartEnabled ? (
+                        <>
+                          <button
+                            type="button"
+                            onClick={() => onSelectItem(item)}
+                            className="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-accent hover:bg-accent-hover text-bg px-5 py-3 text-sm font-medium transition-colors cursor-pointer"
+                          >
+                            {hasOptions ? (
+                              <ShoppingBagIcon className="w-4 h-4 shrink-0" />
+                            ) : (
+                              <PlusIcon className="w-4 h-4 shrink-0" />
+                            )}
+                            <span>
+                              {hasOptions
+                                ? 'Personalizar y agregar'
+                                : site.catalogOrderLabel || 'Agregar al pedido'}
+                            </span>
+                          </button>
+                          <a
+                            href={orderUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Pedir ${item.name} directo por WhatsApp`}
+                            title="Pedir directo por WhatsApp"
+                            className="w-11 h-11 rounded-full border border-border bg-surface hover:border-accent text-dark hover:text-accent inline-flex items-center justify-center shrink-0 transition-colors"
+                          >
+                            <WhatsAppIcon className="w-4 h-4" />
+                          </a>
+                        </>
+                      ) : (
+                        <a
+                          href={orderUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-accent hover:bg-accent-hover text-bg px-6 py-3 text-sm font-medium transition-colors"
+                        >
+                          <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                          <span>{site.catalogOrderLabel || 'Pedir por WhatsApp'}</span>
+                          <ArrowRightIcon className="w-4 h-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
+                        </a>
+                      )}
                     </div>
                   </div>
                 </article>

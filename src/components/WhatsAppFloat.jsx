@@ -7,7 +7,7 @@ export default function WhatsAppFloat({ site }) {
   const ariaLabel = site.whatsappFloat?.ariaLabel || tooltip
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex items-center gap-3 group">
+    <div className="fixed bottom-5 right-5 z-40 flex items-center gap-3 group">
       {/* Discreet Desktop Tooltip */}
       <span
         role="tooltip"

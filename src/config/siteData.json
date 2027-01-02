@@ -73,9 +73,21 @@
   "catalogSectionId": "menu",
   "catalogEyebrow": "Carta de temporada",
   "catalogTitle": "Los favoritos de la casa",
-  "catalogSubtitle": "Elige tu antojo y envíanos tu pedido en un clic. Lo preparamos al momento.",
-  "catalogOrderLabel": "Pedir por WhatsApp",
+  "catalogSubtitle": "Personaliza tu pedido, arma tu carrito y envíalo completo por WhatsApp en un clic.",
+  "catalogOrderLabel": "Agregar al pedido",
   "catalogMessagePrefix": "Hola Brava Café & Bistro, quiero pedir:",
+  "cart": {
+    "enabled": true,
+    "currencySymbol": "S/",
+    "pickupLabel": "Recojo en tienda (Gratis)",
+    "deliveryLabel": "Delivery a domicilio",
+    "deliveryZones": [
+      { "id": "centro", "label": "Miraflores / Zona céntrica", "fee": 5 },
+      { "id": "cercano", "label": "San Isidro / Barranco / Surquillo", "fee": 7 },
+      { "id": "extendido", "label": "Surco / San Borja / Otros", "fee": 9 }
+    ],
+    "paymentMethods": ["Yape", "Plin", "Tarjeta", "Efectivo"]
+  },
   "catalogCategories": [
     { "id": "all", "label": "Toda la carta" },
     { "id": "cafe", "label": "Café de especialidad" },
@@ -88,9 +100,21 @@
       "category": "bistro",
       "badge": "Más pedido",
       "price": "S/ 38.00",
+      "priceValue": 38,
       "description": "Dos cafés de especialidad a elección, croissant de mantequilla recién horneado, tostada de palta y jugo natural.",
       "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80&fm=webp",
-      "alt": "Box Desayuno Brava con pastelería artesanal y acompañamientos frescos"
+      "alt": "Box Desayuno Brava con pastelería artesanal y acompañamientos frescos",
+      "optionGroups": [
+        {
+          "id": "cafe-box",
+          "label": "Elige los cafés del box",
+          "choices": [
+            { "id": "latte-caliente", "label": "2 Lattes calientes", "extra": 0 },
+            { "id": "latte-frio", "label": "2 Lattes fríos", "extra": 0 },
+            { "id": "mixto", "label": "1 Flat White + 1 Latte frío", "extra": 2 }
+          ]
+        }
+      ]
     },
     {
       "id": "latte-vainilla-frio",
@@ -98,9 +122,29 @@
       "category": "cafe",
       "badge": "Café frío",
       "price": "S/ 14.00",
+      "priceValue": 14,
       "description": "Doble espresso de origen Cajamarca sobre hielo cristalino, leche cremosa y sirope artesanal de vainilla en vaina.",
       "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=80&fm=webp",
-      "alt": "Latte Vainilla Frío servido en vaso de vidrio con hielo"
+      "alt": "Latte Vainilla Frío servido en vaso de vidrio con hielo",
+      "optionGroups": [
+        {
+          "id": "tamano",
+          "label": "Tamaño",
+          "choices": [
+            { "id": "regular", "label": "Regular (12 oz)", "extra": 0 },
+            { "id": "grande", "label": "Grande (16 oz)", "extra": 3 }
+          ]
+        },
+        {
+          "id": "leche",
+          "label": "Tipo de leche",
+          "choices": [
+            { "id": "entera", "label": "Leche entera", "extra": 0 },
+            { "id": "deslactosada", "label": "Deslactosada", "extra": 1.5 },
+            { "id": "avena", "label": "Bebida de avena", "extra": 2.5 }
+          ]
+        }
+      ]
     },
     {
       "id": "croissant-mantequilla",
@@ -108,9 +152,20 @@
       "category": "bistro",
       "badge": "Horneado hoy",
       "price": "S/ 12.00",
+      "priceValue": 12,
       "description": "Hojaldre dorado de 27 capas laminado con mantequilla europea, corteza crujiente y miga aireada.",
       "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80&fm=webp",
-      "alt": "Croissant artesanal de mantequilla recién horneado"
+      "alt": "Croissant artesanal de mantequilla recién horneado",
+      "optionGroups": [
+        {
+          "id": "acompanamiento",
+          "label": "Acompañamiento opcional",
+          "choices": [
+            { "id": "clasico", "label": "Clásico recién horneado", "extra": 0 },
+            { "id": "mermelada", "label": "Con mermelada artesanal de frutos rojos", "extra": 3 }
+          ]
+        }
+      ]
     },
     {
       "id": "flat-white-origen",
@@ -118,9 +173,21 @@
       "category": "cafe",
       "badge": "Cajamarca",
       "price": "S/ 13.50",
+      "priceValue": 13.5,
       "description": "Extracción precisa con notas a cacao tostado y panela, texturizado con microespuma sedosa.",
       "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=80&fm=webp",
-      "alt": "Flat White con arte latte en taza cerámica artesanal"
+      "alt": "Flat White con arte latte en taza cerámica artesanal",
+      "optionGroups": [
+        {
+          "id": "leche-fw",
+          "label": "Tipo de leche",
+          "choices": [
+            { "id": "entera", "label": "Leche entera", "extra": 0 },
+            { "id": "deslactosada", "label": "Deslactosada", "extra": 1.5 },
+            { "id": "avena", "label": "Bebida de avena", "extra": 2.5 }
+          ]
+        }
+      ]
     },
     {
       "id": "tostada-palta-masa-madre",
@@ -128,9 +195,20 @@
       "category": "bistro",
       "badge": "Bistro",
       "price": "S/ 24.00",
+      "priceValue": 24,
       "description": "Pan campesino de fermentación natural, palta hass machacada con limón sutil, aceite de oliva y semillas tostadas.",
       "image": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=80&fm=webp",
-      "alt": "Tostada de masa madre con palta fresca y semillas"
+      "alt": "Tostada de masa madre con palta fresca y semillas",
+      "optionGroups": [
+        {
+          "id": "extra-tostada",
+          "label": "Extra opcional",
+          "choices": [
+            { "id": "sin-extra", "label": "Receta original", "extra": 0 },
+            { "id": "huevo", "label": "Agregar huevo pochado orgánico", "extra": 4 }
+          ]
+        }
+      ]
     },
     {
       "id": "pain-au-chocolat",
@@ -138,6 +216,7 @@
       "category": "bistro",
       "badge": "Cacao 70%",
       "price": "S/ 14.50",
+      "priceValue": 14.5,
       "description": "Masa hojaldrada tibia rellena con doble barra de chocolate peruano al 70% de origen Amazonas.",
       "image": "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=80&fm=webp",
       "alt": "Pain au Chocolat artesanal con relleno de chocolate peruano"
